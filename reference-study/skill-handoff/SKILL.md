@@ -1,0 +1,5 @@
+---
+name: produce-paper-stage-explainers
+description: Create original, voice-led vertical explainers with physical teaching props, layered illustration, controlled 3D and measurable visual comparisons.
+---
+Start with the single relationship the viewer should understand. Write the spoken line and choose the frame that proves it. Map each phrase to an everyday view, a comparison, an isolated model or an explanatory layer. Reuse the existing set when the point is a change of condition (V08 30.30–32.50). Select geometry using references/scene-construction.md. Set stable colour identities from references/visual-style.md, then animate from references/motion-timing.md. Build exact titles and audio cues using references/type-audio.md. Choose one of references/recipes.md and inspect the rendered result using references/quality.md. Preserve the original topic’s facts; fact-check the new script independently. Export the finished film with the user's recording. Disclose estimated sync if speech could not be timed.
