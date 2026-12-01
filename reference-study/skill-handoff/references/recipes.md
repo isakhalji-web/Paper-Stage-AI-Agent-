@@ -1,0 +1,5 @@
+A. Compare two states. Build a fixed prop, backdrop, independent light/state layers and label plate. Open on the baseline. Change the main condition, update its indicator, then reveal the second title and hold. V08 30.30–32.50.
+B. Isolate an object and reveal scale. Use a silhouette, cradle, balancing highlight and ground shadow. Start too close to identify the stand. Pull back, settle, then populate the surface with markers. V01 11.57–18.8.
+C. Expose hidden layers. Use front surface, cutaway mask, different internal materials, and a fixed registration point. Shift from exterior to section, move one contacting object, then return to the surface. V07 31.57–51.4 and 126.5–130.6.
+D. Recode one quantity. Use repeated units and a count window. Establish a single unit, widen to show repetition, then change occupancy or colour. V03 102.8–105; V10 119.6–129.9.
+E. Compare four categories. Assign four colours first. Clear the board, seat the items one by one, add the title and retain those colours in the next set. V06 28.10–31.43.
